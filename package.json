@@ -4,10 +4,10 @@
   "description": "Web server for GoLive bot",
   "main": "index.js",
   "dependencies": {
-    "@ericw9079/database": "^1.0.2",
+    "@ericw9079/database": "^1.0.3",
     "@ericw9079/logger": "^3.0.5",
-    "express": "^4.22.2",
-    "hbs": "^4.3.0"
+    "express": "^4.22.3",
+    "hbs": "^4.4.0"
   },
   "scripts": {
     "start": "node ."
